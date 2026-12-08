@@ -8,6 +8,8 @@ I’m a senior C#/.NET developer and hands-on systems designer based in Denmark.
 
 **Work in progress.** AegisSync is a Windows file synchronisation system for large collections across local and networked machines. It lets you review the proposed changes before running a job, resume an interrupted job and verify copied files with SHA-256. Endpoint services can hash files locally, avoiding a second read across the network for verification.
 
+<img src="./skyline.jpg" alt="Amber skyline with a central tower above a sunlit road" width="600">
+
 ## Other projects
 
 - **Cadenza Music Library** is a Windows application for cataloguing recordings and finding the corresponding audio across local and network folders. I built it to replace my IBM Notes catalogue. The case study follows a WPF editing bug from reproduction through changes to my Codex review and testing workflow. [Source](https://github.com/rmannstaedt/Cadenza-Music-Library) · [Engineering case study](https://github.com/rmannstaedt/Cadenza-Music-Library/blob/main/docs/CADENZA_ENGINEERING_CASE_STUDY.md)
